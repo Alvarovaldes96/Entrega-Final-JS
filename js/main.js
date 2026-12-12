@@ -101,7 +101,7 @@ function renderizarProductos(lista) {
     }
     listaProductos.innerHTML = lista.map(({ id, nombre, precio, stock, imagen }) => `
         <article class="tarjeta">
-            <img src="../assets/${imagen}" alt="${nombre}" loading="lazy">
+            <img src="../img/${imagen}" alt="${nombre}" loading="lazy">
             <h3 class="tarjeta__nombre">${nombre}</h3>
             <p>${formatearPrecio(precio)}</p>
             <p class="tarjeta__stock">${stock > 0 ? "Stock: " + stock : "Sin stock"}</p>
