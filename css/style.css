@@ -859,6 +859,39 @@ Estilos de buscador, filtros, tienda, carrito y mensajes
     cursor: pointer;
 }
 
+.carrito__item {
+    flex-wrap: wrap;
+}
+
+.carrito__item .tarjeta__nombre {
+    flex: 1 1 100%;
+}
+
+.carrito__cantidad {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.carrito__restar, .carrito__sumar {
+    border: none;
+    border-radius: 50%;
+    width: 1.8rem;
+    height: 1.8rem;
+    background-color: rgb(255, 214, 214);
+    color: rgb (91, 58, 41);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.carrito__restar:hover, .carrito__sumar:hover {
+    background-color: rgb(255, 189, 189);
+}
+
+.carrito__item > span:not(.tarjeta__nombre) {
+    margin-left: auto;
+}
+
 .carrito__total {
     font-size: 1.2rem;
     font-weight: 700;
