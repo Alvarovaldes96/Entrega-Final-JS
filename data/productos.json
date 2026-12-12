@@ -1,0 +1,18 @@
+[
+    { "id": 1, "nombre": "maintenance criadores", "categoria": "alimentos", "precio": 25000, "stock": 10, "imagen": "comida-perros/maintenance-criadores-perro.JPG" },
+    { "id": 2, "nombre": "pedigree", "categoria": "alimentos", "precio": 22000, "stock": 10, "imagen": "comida-perros/pedigree-adulto-perro.JPG" },
+    { "id": 3, "nombre": "purina proplan", "categoria": "alimentos", "precio": 30000, "stock": 8, "imagen": "comida-perros/purina-proplan-perro.JPG" },
+    { "id": 4, "nombre": "royal canin puppy", "categoria": "alimentos", "precio": 35000, "stock": 6, "imagen": "comida-perros/royalcanin-puppy-perro.JPG" },
+    { "id": 5, "nombre": "catpro", "categoria": "alimentos", "precio": 18000, "stock": 10, "imagen": "comida-gatos/catpro-gato.JPG" },
+    { "id": 6, "nombre": "purina gato", "categoria": "alimentos", "precio": 20000, "stock": 10, "imagen": "comida-gatos/purina-gato.JPG" },
+    { "id": 7, "nombre": "raza gato", "categoria": "alimentos", "precio": 15000, "stock": 10, "imagen": "comida-gatos/raza-gato.JPG" },
+    { "id": 8, "nombre": "whiskas", "categoria": "alimentos", "precio": 19000, "stock": 10, "imagen": "comida-gatos/whiskas-gato.JPG" },
+    { "id": 9, "nombre": "pechera", "categoria": "accesorios", "precio": 8000, "stock": 15, "imagen": "accesorios/pechera-perro.JPG" },
+    { "id": 10, "nombre": "cepillo", "categoria": "accesorios", "precio": 5000, "stock": 15, "imagen": "accesorios/cepillo-pelos.JPG" },
+    { "id": 11, "nombre": "collar universal", "categoria": "accesorios", "precio": 4500, "stock": 20, "imagen": "accesorios/collar-universal.JPG" },
+    { "id": 12, "nombre": "collar gato", "categoria": "accesorios", "precio": 3500, "stock": 20, "imagen": "accesorios/collar-gato.JPG" },
+    { "id": 13, "nombre": "plato basico", "categoria": "accesorios", "precio": 3000, "stock": 20, "imagen": "accesorios/plato-comida-basico.JPG" },
+    { "id": 14, "nombre": "cucha piel premium", "categoria": "accesorios", "precio": 60000, "stock": 5, "imagen": "accesorios/cucha-piel-premium.JPG" },
+    { "id": 15, "nombre": "cucha premium", "categoria": "accesorios", "precio": 55000, "stock": 5, "imagen": "accesorios/cucha-2.JPG" },
+    { "id": 16, "nombre": "ruedita gato", "categoria": "accesorios", "precio": 6000, "stock": 12, "imagen": "accesorios/ruedita-juguete-gato.JPG" }
+]
